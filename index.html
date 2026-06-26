@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV — Abdoulaye Bousso</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Bouton télécharger PDF -->
+    <button id="btn-download" title="Télécharger en PDF">
+        <i class="fas fa-download"></i>
+    </button>
+
+    <!-- Bouton retour en haut -->
+    <button id="back-to-top" title="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bouton mode sombre/clair -->
+    <button id="theme-toggle" title="Basculer le thème">
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a class="nav-brand" href="#">AB<span class="dot">.</span></a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a class="nav-link" href="#about">À propos</a></li>
+                <li><a class="nav-link" href="#formation">Formation</a></li>
+                <li><a class="nav-link" href="#competences">Skills</a></li>
+                <li><a class="nav-link" href="#experiences">Expériences</a></li>
+                <li><a class="nav-link" href="#projets">Projets</a></li>
+                <li><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <header id="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-glow"></div>
+        <div class="hero-scan"></div>
+        <div class="hero-content">
+            <div class="hero-left">
+                <p class="eyebrow">// Étudiant en Licence 2 Informatique</p>
+                <h1>Abdoulaye<br><span class="name-accent">Bousso</span></h1>
+                <p class="subtitle">
+                    <span class="sub-prefix">&gt;_</span>
+                    Développeur Web &amp; Passionné d'Intelligence Artificielle
+                </p>
+                <div class="hero-badges">
+                    <span class="badge-info"><i class="fas fa-envelope"></i>abdoulaye.bousso@univ-thies.sn</span>
+                    <span class="badge-info"><i class="fas fa-phone"></i>+221 77 122 46 26</span>
+                    <span class="badge-info"><i class="fas fa-map-marker-alt"></i>Dakar, Sénégal</span>
+                </div>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary">Me contacter <i class="fas fa-arrow-right"></i></a>
+                    <a href="#projets" class="btn-secondary">Voir mes projets</a>
+                    <button id="dl-hero" class="btn-ghost"><i class="fas fa-download"></i> Télécharger CV</button>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="photo-wrapper">
+                    <div class="photo-hex"></div>
+                    <div class="photo-ring-outer"></div>
+                    <div class="photo-ring-inner"></div>
+                    <img src="images/profil.jpeg" alt="Abdoulaye Bousso" class="photo-img">
+                    <div class="photo-dot photo-dot-1"></div>
+                    <div class="photo-dot photo-dot-2"></div>
+                    <div class="photo-dot photo-dot-3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Défiler</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== À PROPOS ===== -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-label">01 — À propos</div>
+                <h2 class="section-title">Qui suis-je ?</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <p>
+                            Étudiant en deuxième année de Licence Informatique à l'<strong>Université Iba Der Thiam de Thiès</strong>,
+                            je suis passionné par le développement web et les nouvelles technologies.
+                            Curieux et rigoureux, j'aime transformer des idées en solutions concrètes et élégantes.
+                        </p>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-card">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Années d'études</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">Projets réalisés</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FORMATION ===== -->
+        <section id="formation" class="section section-alt">
+            <div class="container">
+                <div class="section-label">02 — Formation</div>
+                <h2 class="section-title">Parcours académique</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023 — En cours</div>
+                        <div class="timeline-card">
+                            <h3>Licence 2 Informatique</h3>
+                            <p class="timeline-school">Université Iba Der Thiam — Thiès, Sénégal</p>
+                            <p>Algorithmes, bases de données, développement web, systèmes d'exploitation, réseaux.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022 — 2023</div>
+                        <div class="timeline-card">
+                            <h3>Licence 1 Informatique</h3>
+                            <p class="timeline-school">Université Iba Der Thiam — Thiès, Sénégal</p>
+                            <p>Programmation C, mathématiques discrètes, architecture des ordinateurs.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2021 — 2022</div>
+                        <div class="timeline-card">
+                            <h3>Baccalauréat Série STIDD</h3>
+                            <p class="timeline-school">Lycée technique Maurice Delafosse — Dakar, Sénégal</p>
+                            <p>Mathématiques, Sciences Physiques, Construction mécanique, Mécanique.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== COMPÉTENCES ===== -->
+        <section id="competences" class="section">
+            <div class="container">
+                <div class="section-label">03 — Compétences</div>
+                <h2 class="section-title">Mes compétences</h2>
+                <div class="skills-grid">
+                    <!-- Techniques -->
+                    <div class="skills-col">
+                        <h3 class="skills-group-title">⟨/⟩ Techniques</h3>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-header">
+                                <span class="skill-name">HTML5 / CSS3</span>
+                                <span class="skill-pct">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="70">
+                            <div class="skill-header">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-pct">70%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-header">
+                                <span class="skill-name">C / Algorithmique</span>
+                                <span class="skill-pct">80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="65">
+                            <div class="skill-header">
+                                <span class="skill-name">SQL / SQLite</span>
+                                <span class="skill-pct">65%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="60">
+                            <div class="skill-header">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-pct">60%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                    </div>
+                    <!-- Transversales -->
+                    <div class="skills-col">
+                        <h3 class="skills-group-title">◈ Transversales</h3>
+                        <div class="skill-item" data-level="90">
+                            <div class="skill-header">
+                                <span class="skill-name">Travail en équipe</span>
+                                <span class="skill-pct">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-header">
+                                <span class="skill-name">Résolution de problèmes</span>
+                                <span class="skill-pct">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-header">
+                                <span class="skill-name">Communication</span>
+                                <span class="skill-pct">75%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-header">
+                                <span class="skill-name">Autonomie</span>
+                                <span class="skill-pct">80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== EXPÉRIENCES ===== -->
+        <section id="experiences" class="section section-alt">
+            <div class="container">
+                <div class="section-label">04 — Expériences</div>
+                <h2 class="section-title">Expériences</h2>
+                <div class="exp-grid">
+                    <div class="exp-card">
+                        <div class="exp-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Stage Développement Web</h3>
+                        <p class="exp-company">Entreprise Tech Dakar — Été 2024</p>
+                        <p>Développement de pages web responsives, intégration de maquettes HTML/CSS, participation à des réunions d'équipe agile.</p>
+                    </div>
+                    <div class="exp-card">
+                        <div class="exp-icon"><i class="fas fa-users"></i></div>
+                        <h3>Tuteur Informatique Bénévole</h3>
+                        <p class="exp-company">Association Jeunesse Numérique — 2023</p>
+                        <p>Initiation à l'informatique pour des lycéens, enseignement des bases de la programmation et d'internet.</p>
+                    </div>
+                    <div class="exp-card">
+                        <div class="exp-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <h3>Représentant de classe</h3>
+                        <p class="exp-company">Université Iba Der Thiam — 2022-2023</p>
+                        <p>Coordination entre étudiants et administration, organisation d'activités pédagogiques.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJETS ===== -->
+        <section id="projets" class="section">
+            <div class="container">
+                <div class="section-label">05 — Projets</div>
+                <h2 class="section-title">Projets réalisés</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-num">01</div>
+                        <h3>Application Bibliothèque</h3>
+                        <p>Système de gestion de bibliothèque en C avec recherche dichotomique, ajout et affichage de livres via menu interactif.</p>
+                        <div class="project-tags">
+                            <span>C</span><span>Structures</span><span>Algorithmique</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-num">02</div>
+                        <h3>Base de Données Médicale</h3>
+                        <p>Conception d'une base de données SQLite pour une application médicale avec gestion des patients, services et assurances.</p>
+                        <div class="project-tags">
+                            <span>SQL</span><span>SQLite</span><span>Modélisation</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-num">03</div>
+                        <h3>CV Interactif</h3>
+                        <p>Développement d'un CV web moderne et responsive avec mode sombre, animations et formulaire de contact en HTML/CSS/JS pur.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-num">04</div>
+                        <h3>Gestion de Personnes</h3>
+                        <p>Programme C de gestion d'un annuaire de personnes avec saisie, validation et affichage structuré via menu interactif.</p>
+                        <div class="project-tags">
+                            <span>C</span><span>Struct</span><span>Validation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== LANGUES & INTÉRÊTS ===== -->
+        <section id="langues" class="section section-alt">
+            <div class="container">
+                <div class="lang-interests-grid">
+                    <!-- Langues -->
+                    <div>
+                        <div class="section-label">06 — Langues</div>
+                        <h2 class="section-title">Langues</h2>
+                        <div class="langue-item">
+                            <span class="langue-nom">Wolof</span>
+                            <span class="badge-langue natif">Langue maternelle</span>
+                        </div>
+                        <div class="langue-item">
+                            <span class="langue-nom">Français</span>
+                            <span class="badge-langue courant">Courant</span>
+                        </div>
+                        <div class="langue-item">
+                            <span class="langue-nom">Anglais</span>
+                            <span class="badge-langue intermediaire">Intermédiaire</span>
+                        </div>
+                    </div>
+                    <!-- Intérêts -->
+                    <div>
+                        <div class="section-label">07 — Centres d'intérêt</div>
+                        <h2 class="section-title">Intérêts</h2>
+                        <div class="interests-list">
+                            <div class="interest-chip"><i class="fas fa-code"></i>Programmation</div>
+                            <div class="interest-chip"><i class="fas fa-robot"></i>Intelligence Artificielle</div>
+                            <div class="interest-chip"><i class="fas fa-book"></i>Lecture Tech</div>
+                            <div class="interest-chip"><i class="fas fa-futbol"></i>Football</div>
+                            <div class="interest-chip"><i class="fas fa-chess"></i>Échecs</div>
+                            <div class="interest-chip"><i class="fas fa-music"></i>Musique</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-label">08 — Contact</div>
+                <h2 class="section-title">Me contacter</h2>
+                <div class="contact-grid">
+                    <!-- Infos -->
+                    <div class="contact-info">
+                        <p class="contact-intro">Disponible pour un stage, une collaboration ou tout échange autour du développement web et de l'informatique.</p>
+                        <div class="contact-links">
+                            <a href="mailto:abdoulaye.bousso@univ-thies.sn">
+                                <i class="fas fa-envelope"></i>abdoulaye.bousso@univ-thies.sn
+                            </a>
+                            <a href="tel:+221771224626">
+                                <i class="fas fa-phone"></i>+221 77 122 46 26
+                            </a>
+                            <a href="https://www.linkedin.com/in/abdoulaye-bousso" target="_blank">
+                                <i class="fab fa-linkedin"></i>linkedin.com/in/abdoulaye-bousso
+                            </a>
+                            <a href="https://github.com/abdoulayebousso-cmd" target="_blank">
+                                <i class="fab fa-github"></i>github.com/abdoulayebousso-cmd
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Formulaire -->
+                    <div class="contact-form-wrapper">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label class="form-label" for="name">Nom complet</label>
+                                <input type="text" class="form-input" id="name" placeholder="Votre nom">
+                                <span class="error-msg" id="name-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">E-mail</label>
+                                <input type="email" class="form-input" id="email" placeholder="votre@email.com">
+                                <span class="error-msg" id="email-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="message">Message</label>
+                                <textarea class="form-input" id="message" rows="4" placeholder="Votre message..."></textarea>
+                                <span class="error-msg" id="message-error"></span>
+                            </div>
+                            <button type="submit" class="btn-primary" id="submit-btn">
+                                Envoyer <i class="fas fa-paper-plane"></i>
+                            </button>
+                            <p class="form-success" id="form-success">
+                                ✔ Message envoyé avec succès !
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+        <div class="footer-inner">
+            <p class="footer-brand">AB<span class="dot">.</span></p>
+            <p class="footer-copy">© 2025 Abdoulaye Bousso — Université Iba Der Thiam de Thiès</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/abdoulaye-bousso" target="_blank" class="footer-icon"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/abdoulayebousso-cmd" target="_blank" class="footer-icon"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- Script perso -->
+    <script src="js/script.js"></script>
+    <script>
+        /* ===== EmailJS ===== */
+        emailjs.init({ publicKey: "0HgJyLP4QyYfi7HJ-" });
+
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nameEl    = document.getElementById('name');
+            const emailEl   = document.getElementById('email');
+            const messageEl = document.getElementById('message');
+            const nameErr   = document.getElementById('name-error');
+            const emailErr  = document.getElementById('email-error');
+            const msgErr    = document.getElementById('message-error');
+            const success   = document.getElementById('form-success');
+            const btn       = document.getElementById('submit-btn');
+
+            nameErr.textContent = emailErr.textContent = msgErr.textContent = '';
+            success.style.display = 'none';
+
+            let valid = true;
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!nameEl.value.trim())                          { nameErr.textContent = 'Le nom est requis.'; valid = false; }
+            if (!emailEl.value.trim())                         { emailErr.textContent = "L'e-mail est requis."; valid = false; }
+            else if (!emailRegex.test(emailEl.value.trim()))   { emailErr.textContent = "Format d'e-mail invalide."; valid = false; }
+            if (!messageEl.value.trim())                       { msgErr.textContent = 'Le message est requis.'; valid = false; }
+            if (!valid) return;
+
+            btn.disabled = true;
+            btn.innerHTML = 'Envoi... <i class="fas fa-spinner fa-spin"></i>';
+
+            emailjs.send("service_pbjfcnq", "template_dt58uea", {
+                name: nameEl.value.trim(),
+                email: emailEl.value.trim(),
+                message: messageEl.value.trim()
+            }).then(() => {
+                success.style.display = 'block';
+                document.getElementById('contact-form').reset();
+                btn.disabled = false;
+                btn.innerHTML = 'Envoyer <i class="fas fa-paper-plane"></i>';
+                setTimeout(() => { success.style.display = 'none'; }, 5000);
+            }).catch(err => {
+                console.error(err);
+                alert("Erreur lors de l'envoi. Réessayez.");
+                btn.disabled = false;
+                btn.innerHTML = 'Envoyer <i class="fas fa-paper-plane"></i>';
+            });
+        });
+    </script>
+</body>
+</html>
