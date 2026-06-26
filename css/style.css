@@ -1,7 +1,7 @@
 /* ============================================================
    CV ABDOULAYE BOUSSO — Typographie refonte complète
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;700;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
     /* === PALETTE OR/DORÉ === */
@@ -23,9 +23,9 @@
     --text-muted:  #A89878;
     --text-dim:    #5A4E36;
 
-    /* === TYPO — Inter partout sauf titres et monospace === */
+    /* === TYPO — Inter corps, Playfair titres, mono === */
     --font-body:  'Inter', system-ui, sans-serif;
-    --font-title: 'Orbitron', sans-serif;
+    --font-title: 'Playfair Display', Georgia, serif;
     --font-mono:  'JetBrains Mono', monospace;
 
     /* === TAILLES === */
@@ -267,19 +267,21 @@ body.light #navbar { background: rgba(250,246,238,0.92); }
     opacity: 0.85;
 }
 
-/* --- H1 : Orbitron, gras, aéré --- */
+/* --- H1 : Playfair Display, gras, élégant --- */
 h1 {
     font-family: var(--font-title);
     font-size: var(--text-hero);
     font-weight: 900;
-    line-height: 1.08;
+    line-height: 1.05;
     margin-bottom: 20px;
     color: var(--text);
-    letter-spacing: -0.01em;
+    letter-spacing: -0.02em;
 }
 .name-accent {
+    font-style: italic;
+    font-weight: 700;
     color: var(--gold);
-    text-shadow: 0 0 36px rgba(212,160,23,0.55);
+    text-shadow: 0 0 36px rgba(212,160,23,0.45);
 }
 
 /* --- Subtitle : Inter propre, lisible --- */
@@ -513,11 +515,12 @@ h1 {
     background: var(--gold);
 }
 
-/* Titre de section : Orbitron, plus grand, mieux espacé */
+/* Titre de section : Playfair Display, droit, sobre */
 .section-title {
     font-family: var(--font-title);
     font-size: var(--text-3xl);
     font-weight: 700;
+    font-style: normal;
     color: var(--text);
     margin-bottom: 48px;
     position: relative;
@@ -581,7 +584,7 @@ h1 {
 }
 .stat-number {
     display: block;
-    font-family: var(--font-title);
+    font-family: var(--font-body);
     font-size: 2rem;
     font-weight: 700;
     color: var(--gold);
@@ -849,10 +852,10 @@ h1 {
 .project-card:hover::after { transform: scaleX(1); }
 
 .project-num {
-    font-family: var(--font-title);
+    font-family: var(--font-body);
     font-size: 2.4rem;
     color: rgba(212,160,23,0.1);
-    font-weight: 900;
+    font-weight: 800;
     margin-bottom: 12px;
     transition: color 0.3s;
     line-height: 1;
